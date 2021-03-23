@@ -1,6 +1,10 @@
 
 ### Project documentation
 
+### CI Instructions
+
+- If you want to collaborate to this project, make sure you sending a PR to master branch so it can automatically run the tests before the merge.
+
 ### Standards
 
 Following the SOLID principles, this projects aims to use the following standards and libraries to help in this process:
